@@ -1,0 +1,1 @@
+As a student, I want AI to organize and summarize my notes automatically, so that I can easily review and submit my work on time.
